@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maleèk Aloui | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">M<span>.Aloui</span></div>
+        <div class="nav-right">
+            <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+            <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <aside class="sidebar" id="sidebarContainer">
+        <nav class="nav-links" id="navLinks">
+            <a href="#" class="nav-tab active" data-target="about"><i class="fas fa-user"></i> About</a>
+            <a href="#" class="nav-tab" data-target="skills"><i class="fas fa-code"></i> Skills</a>
+            <a href="#" class="nav-tab" data-target="projects"><i class="fas fa-project-diagram"></i> Projects</a>
+            <a href="#" class="nav-tab" data-target="contact"><i class="fas fa-envelope"></i> Contact</a>
+        </nav>
+    </aside>
+
+    <main>
+        <section id="about" class="active">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Malek Aloui</span></h1>
+                <h2>Software Engineering Student & Full-Stack Intern</h2>
+                <p>Currently in my 2nd year of LSI, passionated about building clean web applications and exploring AI. Doing my internship at DecodeLabs.</p>
+                <div class="social-icons">
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+                <a href="#" id="hero-contact-btn" class="btn">Get In Touch</a>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card"><i class="fab fa-html5 html-icon"></i> <h3>HTML5</h3></div>
+                <div class="skill-card"><i class="fab fa-css3-alt css-icon"></i> <h3>CSS3</h3></div>
+                <div class="skill-card"><i class="fab fa-js javascript-icon"></i> <h3>JavaScript</h3></div>
+                <div class="skill-card"><i class="fab fa-php php-icon"></i> <h3>PHP</h3></div>
+                <div class="skill-card"><i class="fab fa-laravel laravel-icon"></i> <h3>Laravel</h3></div>
+                <div class="skill-card"><i class="fas fa-database sql-icon"></i> <h3>SQL / MySQL</h3></div>
+                <div class="skill-card"><i class="fab fa-java java-icon"></i> <h3>Java</h3></div>
+                <div class="skill-card"><i class="fas fa-wand-magic-sparkles prompt-icon"></i> <h3>Prompt Engineering</h3></div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Pro-Manage Platform</h3>
+                        <p>A comprehensive task and project management dashboard application built to organize workflow efficiently.</p>
+                        <div class="project-tags"><span>PHP</span> <span>Laravel</span> <span>MySQL</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>DecodeLabs Dashboard Interface</h3>
+                        <p>A responsive, modern frontend admin UI crafted with clean HTML, CSS Grid, and custom interactions.</p>
+                        <div class="project-tags"><span>HTML</span> <span>CSS Grid</span> <span>JS Basics</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Contact Me</h2>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Malek Aloui. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

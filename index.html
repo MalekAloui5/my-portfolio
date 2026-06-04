@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maleèk Aloui | Portfolio</title>
+    <title>Malek Aloui | Portfolio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -31,7 +31,7 @@
             <div class="hero-content">
                 <h1>Hi, I'm <span class="highlight">Malek Aloui</span></h1>
                 <h2>Software Engineering Student & Full-Stack Intern</h2>
-                <p>Currently in my 2nd year of LSI, passionated about building clean web applications and exploring AI. Doing my internship at DecodeLabs.</p>
+                <p>Currently in my 2nd year of LSI, passionate about building clean web applications and exploring AI. Doing my internship at DecodeLabs.</p>
                 <div class="social-icons">
                     <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
                     <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
@@ -42,15 +42,8 @@
 
         <section id="skills">
             <h2 class="section-title">My Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card"><i class="fab fa-html5 html-icon"></i> <h3>HTML5</h3></div>
-                <div class="skill-card"><i class="fab fa-css3-alt css-icon"></i> <h3>CSS3</h3></div>
-                <div class="skill-card"><i class="fab fa-js javascript-icon"></i> <h3>JavaScript</h3></div>
-                <div class="skill-card"><i class="fab fa-php php-icon"></i> <h3>PHP</h3></div>
-                <div class="skill-card"><i class="fab fa-laravel laravel-icon"></i> <h3>Laravel</h3></div>
-                <div class="skill-card"><i class="fas fa-database sql-icon"></i> <h3>SQL / MySQL</h3></div>
-                <div class="skill-card"><i class="fab fa-java java-icon"></i> <h3>Java</h3></div>
-                <div class="skill-card"><i class="fas fa-wand-magic-sparkles prompt-icon"></i> <h3>Prompt Engineering</h3></div>
+            <div class="skills-grid" id="skills-grid">
+                <!-- Skills will be loaded dynamically from API -->
             </div>
         </section>
 
@@ -76,7 +69,7 @@
 
         <section id="contact">
             <h2 class="section-title">Contact Me</h2>
-            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+            <form class="contact-form">
                 <input type="text" placeholder="Your Name" required>
                 <input type="email" placeholder="Your Email" required>
                 <textarea placeholder="Your Message" rows="5" required></textarea>
